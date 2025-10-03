@@ -1,0 +1,6 @@
+torch>=1.9.0
+numpy>=1.21.0
+matplotlib>=3.5.0
+pytorch-lightning>=1.6.0
+angler
+scipy
