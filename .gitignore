@@ -244,3 +244,4 @@ t/*
 lightning_logs/*
 fdfd_matrices/*
 *.pth
+checkpoints/*
