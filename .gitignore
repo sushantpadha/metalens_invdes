@@ -245,3 +245,4 @@ lightning_logs/*
 fdfd_matrices/*
 *.pth
 checkpoints/*
+.agents/memory/local/
